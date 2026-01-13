@@ -1,0 +1,25 @@
+{
+    // Cursor/VS Code C# 扩展设置
+    // 这些设置可以帮助解决 DLL 引用问题
+
+    // OmniSharp 设置
+    "omnisharp.enableRoslynAnalyzers": true,
+    "omnisharp.enableEditorConfigSupport": true,
+    "omnisharp.enableImportCompletion": true,
+    "omnisharp.organizeImportsOnFormat": true,
+    "omnisharp.useModernNet": true,
+    
+    // 使用新的 C# 语言服务器 (推荐)
+    // 设置为 false 使用 C# Dev Kit，设置为 true 使用 OmniSharp
+    "dotnet.server.useOmnisharp": false,
+    
+    // 其他有用的设置
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "ms-dotnettools.csharp",
+    
+    // 排除不需要监视的文件夹
+    "files.watcherExclude": {
+        "**/bin/**": true,
+        "**/obj/**": true
+    }
+}
